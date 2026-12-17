@@ -1,6 +1,6 @@
 cask "rolle" do
-  version "0.21.4"
-  sha256 "852db913a960d4009069fa8db859894bff50414abee3fc00177e95e54aeb7a6a"
+  version "0.21.5"
+  sha256 "83e19bc648a97dce8cbe57d2a4c2c67e9bddf18a060649ca35cf2e3781037c8b"
 
   url "https://github.com/nateships/rolle/releases/download/v#{version}/rolle.dmg"
   name "rolle"
