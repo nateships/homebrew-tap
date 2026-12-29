@@ -1,6 +1,6 @@
 cask "sleepbar" do
-  version "1.5.0"
-  sha256 "ed3b08dd262c823cf1303f15d069769050ec5cf9428187c2d82725dbec9b7e3b"
+  version "1.5.1"
+  sha256 "33d35f4f7c1ab0d335b425b088ae1bce4930c99adb2ddbc1d9144c25539396f6"
 
   url "https://github.com/nateships/sleepbar/releases/download/v#{version}/SleepBar.dmg"
   name "SleepBar"
