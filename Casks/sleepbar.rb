@@ -8,7 +8,7 @@ cask "sleepbar" do
   homepage "https://sleepbar.nateships.dev/"
 
   livecheck do
-    url "https://sleepbar.nateships.dev/appcast.xml"
+    url "https://github.com/nateships/sleepbar/releases/latest/download/appcast.xml"
     strategy :sparkle, &:short_version
   end
 
