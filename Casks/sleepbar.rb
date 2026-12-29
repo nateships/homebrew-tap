@@ -5,10 +5,10 @@ cask "sleepbar" do
   url "https://github.com/nateships/sleepbar/releases/download/v#{version}/SleepBar.dmg"
   name "SleepBar"
   desc "Sleep timer for the menu bar"
-  homepage "https://sleepbar.app/"
+  homepage "https://sleepbar.nateships.dev/"
 
   livecheck do
-    url "https://sleepbar.app/appcast.xml"
+    url "https://github.com/nateships/sleepbar/releases/latest/download/appcast.xml"
     strategy :sparkle, &:short_version
   end
 

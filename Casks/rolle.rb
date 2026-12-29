@@ -5,7 +5,7 @@ cask "rolle" do
   url "https://github.com/nateships/rolle/releases/download/v#{version}/rolle.dmg"
   name "rolle"
   desc "Assume any role, any cloud"
-  homepage "https://getrolle.com/"
+  homepage "https://rolle.nateships.dev/"
 
   auto_updates true
   depends_on macos: :monterey
