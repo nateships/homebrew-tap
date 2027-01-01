@@ -1,6 +1,6 @@
 cask "hemodiff" do
-  version "0.3.0"
-  sha256 "d19207314069ae44b8ac7d1042787fae2307af69e04fef8a23aa59873542170d"
+  version "0.3.1"
+  sha256 "55a65139cd9d20c7e6753c2e65b7b420622c44a8f1638ce724baca16d9ccb0dc"
 
   url "https://github.com/nateships/hemodiff/releases/download/v#{version}/hemodiff.dmg"
   name "hemodiff"
